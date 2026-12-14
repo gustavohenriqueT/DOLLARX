@@ -1,0 +1,25 @@
+/* Identidade da Dollar X. Para trocar o visual da loja, mexa só aqui. */
+:root {
+	/* cores tiradas do logo */
+	--preto: #060405;
+	--asfalto: #141112;
+	--asfalto-alto: #211c1d;
+	--linha: #33292a;
+	--ouro: #eabb47;
+	--ouro-escuro: #d59017;
+	--laranja: #db440d;
+	--texto: #f3efe7;
+	--texto-suave: #a99f92;
+	--erro: #ff7a59;
+
+	/* comanda (papel térmico) */
+	--papel: #e7e5df;
+	--tinta: #141112;
+
+	/* tipografia */
+	--fonte: "Archivo Variable", "Archivo", system-ui, sans-serif;
+	--fonte-comanda: "DM Mono", ui-monospace, monospace;
+
+	--raio: 6px;
+	--ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}

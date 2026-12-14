@@ -1,0 +1,81 @@
+import type { Product } from "./types";
+
+const now = Date.now();
+const day = 86_400_000;
+
+// Produtos de exemplo, só aparecem no modo demonstração (sem Supabase).
+export const demoProducts: Product[] = [
+	{
+		id: "demo-1",
+		name: "Kit Dry Fit Pesado",
+		description:
+			"Camiseta e bermuda dry fit, tecido leve que seca rápido. Serve pra treino e pro rolê.",
+		category: "Kits",
+		price: 149.9,
+		sizes: ["P", "M", "G", "GG"],
+		images: [],
+		available: true,
+		isNew: true,
+		createdAt: new Date(now - day).toISOString(),
+	},
+	{
+		id: "demo-2",
+		name: "Camiseta Oversized Preta",
+		description: "Corte largo, 100% algodão, estampa nas costas.",
+		category: "Camisetas",
+		price: 89.9,
+		sizes: ["M", "G", "GG"],
+		images: [],
+		available: true,
+		isNew: true,
+		createdAt: new Date(now - 2 * day).toISOString(),
+	},
+	{
+		id: "demo-3",
+		name: "Bermuda Tactel Cargo",
+		description: "Tactel com bolsos laterais e cós com cordão.",
+		category: "Bermudas",
+		price: 99.9,
+		sizes: ["38", "40", "42", "44"],
+		images: [],
+		available: true,
+		isNew: false,
+		createdAt: new Date(now - 5 * day).toISOString(),
+	},
+	{
+		id: "demo-4",
+		name: "Calça Jogger Streetwear",
+		description: "Moletom leve, barra com elástico e bolso com zíper.",
+		category: "Calças",
+		price: 169.9,
+		sizes: ["P", "M", "G"],
+		images: [],
+		available: true,
+		isNew: false,
+		createdAt: new Date(now - 8 * day).toISOString(),
+	},
+	{
+		id: "demo-5",
+		name: "Tênis Chunky Branco",
+		description: "Solado alto e confortável. Chegou novidade toda semana.",
+		category: "Tênis",
+		price: 249.9,
+		sizes: ["39", "40", "41", "42"],
+		images: [],
+		available: true,
+		isNew: true,
+		createdAt: new Date(now - 3 * day).toISOString(),
+	},
+	{
+		id: "demo-6",
+		name: "Boné Aba Reta",
+		description: "Ajuste traseiro, bordado frontal.",
+		category: "Acessórios",
+		price: 59.9,
+		sizes: ["Único"],
+		images: [],
+		available: false,
+		isNew: false,
+		createdAt: new Date(now - 12 * day).toISOString(),
+	},
+];
